@@ -1,0 +1,27 @@
+# Web / API / Frontend
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12,<1.0.0
+streamlit>=1.40.0,<2.0.0
+requests>=2.32.0,<3.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Persistence
+sqlmodel>=0.0.22,<1.0.0
+sqlalchemy>=2.0.35,<3.0.0
+
+# Deep Learning & Imaging (CPU/GPU 请按 PyTorch 官方指引按需选择索引源)
+torch>=2.4.0,<3.0.0
+torchvision>=0.19.0,<1.0.0
+transformers>=4.46.0,<5.0.0
+safetensors>=0.4.5,<1.0.0
+huggingface-hub>=0.26.0,<1.0.0
+pillow>=10.4.0,<12.0.0
+numpy>=1.26.0,<3.0.0
+
+# Testing & Linting
+pytest>=8.3.0,<9.0.0
+httpx>=0.27.0,<1.0.0
+ruff>=0.7.0,<1.0.0

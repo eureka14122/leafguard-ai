@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "model_key": "plant_resnet50",
+      "display_name": "农作物叶片病害识别 ResNet50 (38类)",
+      "repo_id": "mesabo/agri-plant-disease-resnet50",
+      "revision": "61aa6c309c8e023f1cef5761254039254fddebed",
+      "model_version": "mesabo/agri-plant-disease-resnet50@61aa6c309c8e023f1cef5761254039254fddebed",
+      "license": "Apache-2.0",
+      "domain": "agriculture",
+      "supports_gradcam": true,
+      "gradcam_target_layer": "resnet.encoder.stages[-1]",
+      "files": {
+        "config.json": {
+          "size": 3544,
+          "sha256": "8dfecef99de38c9e38de87cb757407211aaa52d7c95fdbea1f9908e42cada9dc"
+        },
+        "preprocessor_config.json": {
+          "size": 354,
+          "sha256": "07c027b5352e4ef493cc7e02bb7667f4422a7e1785f60561a6caf9d2e743180e"
+        },
+        "model.safetensors": {
+          "size": 94598072,
+          "sha256": "dae1b37f3095cf6446bbaaaee58e524ab755944ffa22da9954e90d0b7af3be33"
+        }
+      },
+      "labels": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy",
+        "Blueberry___healthy",
+        "Cherry_(including_sour)___Powdery_mildew",
+        "Cherry_(including_sour)___healthy",
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "Corn_(maize)___Common_rust_",
+        "Corn_(maize)___Northern_Leaf_Blight",
+        "Corn_(maize)___healthy",
+        "Grape___Black_rot",
+        "Grape___Esca_(Black_Measles)",
+        "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "Grape___healthy",
+        "Orange___Haunglongbing_(Citrus_greening)",
+        "Peach___Bacterial_spot",
+        "Peach___healthy",
+        "Pepper,_bell___Bacterial_spot",
+        "Pepper,_bell___healthy",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy",
+        "Raspberry___healthy",
+        "Soybean___healthy",
+        "Squash___Powdery_mildew",
+        "Strawberry___Leaf_scorch",
+        "Strawberry___healthy",
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Spider_mites Two-spotted_spider_mite",
+        "Tomato___Target_Spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ]
+    }
+  ]
+}
